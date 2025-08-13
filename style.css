@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 80vh; 
+  display: flex;
+  justify-content: center;  
+  align-items: center; 
+  background-color: #d3d6db;     
+}
+.testimonial-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: auto;
+    padding: 20px;
+    width: 40%;
+    border: 8px solid #680747;
+    border-radius: 50% 20% / 10% 40%;
+    background-color: #c3195d;
+    color: white;
+    box-shadow: 2px 2px 10px #f70776;
+}
+img{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    position: relative;
+    top: -80px;
+    object-fit: cover;
+    margin-bottom: -50px;
+    border: 5px solid black;
+    box-shadow: 2px 2px 10px #141010;
+}
+
+@media (max-width:500px) {
+    .testimonial-container{
+        width: 90%;
+    }
+    
+    
+}
+
+@media (max-width:980px) {
+    .testimonial-container{
+        width: 60%;
+    }
+    img{
+        height: 100px;
+    width:100px;
+
+    }
+    
+}
